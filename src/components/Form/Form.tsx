@@ -73,7 +73,7 @@ export function Form() {
           errors={state.errors}
         />
         <ReCAPTCHA
-          sitekey="6LeZavsrAAAAAFPOpTxaygTkf0DSEs0Rz837JmW5"
+          sitekey="6LfngfsrAAAAANnmtfAEIr08cxz8abWj1_RY5Q03"
           onChange={(e) => {
             setIsHuman(true)
           }}
