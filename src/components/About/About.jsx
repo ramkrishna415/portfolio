@@ -102,14 +102,16 @@ export function About() {
          <img 
   src={Ramji} 
   alt="Ramkrishna upadhyay" 
-  style={{ 
-    borderRadius: "50%",      
-    objectFit: "cover", 
-     objectPosition: "top center",      
-    width: "500px",         
-    height: "500px"           
-  }} 
+  //  style={{ 
+  //    borderRadius: "50%",      
+  //   objectFit: "cover", 
+  //     objectPosition: "top center",      
+  //    width: "500px",         
+  //    height: "500px"           
+  //  }} 
 />
+
+  
          
         </ScrollAnimation>
       </div>

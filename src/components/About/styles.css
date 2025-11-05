@@ -1,3 +1,11 @@
+.about-image img{
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  width: 500px;
+  height: 500px;
+}
+
 .about-container {
   margin-top: 12rem;
   display: grid;
@@ -99,5 +107,15 @@
   
   .about-container .about-image img:hover {
     filter: grayscale(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-image {
+    width: 80%;
+    height: auto;        
+    max-width: 320px;      
+    margin: 0 auto;
+    display: block;
   }
 }
