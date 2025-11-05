@@ -110,12 +110,10 @@
   }
 
    .about-image img {
-    width: 80px;
-    height: 80px;
     border-radius: 50%;
-    object-fit: cover;
-    object-position: top center;
-    margin: 0 auto;
-    display: block;
+  object-fit: cover;
+  object-position: top center;
+  width: 180px;
+  height: 180px;
    }
 }
