@@ -29,12 +29,19 @@ function Project() {
               </svg>
               <div className="project-links">
                 <a
-                  href="https://github.com/CodeVinayak/MultilingualVQ"
+                  href="https://github.com/ramkrishna415/linkdinClone"
                  
                   target="_blank"
                   rel="noreferrer"
                 >
                   <img src={githubIcon} alt="GitHub" />
+                   <a
+                  href="https://linkdin-clone-theta.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <img src={externalLink} alt="Visit site" />
+                </a>
                 </a>
               </div>
             </header>
@@ -46,14 +53,15 @@ function Project() {
                 creation, likes, comments, and connections with a responsive
                 interface.
               </p>
-                <button style={{height:"3rem",width:"5rem"}} onClick={() => window.open("https://linkdin-clone-theta.vercel.app/", "_blank")}
-                >Link</button>
+                
             </div>
             <footer>
               <ul className="tech-list">
                 <li>Express.js</li>
                 <li>React.js</li>
                 <li>Node.js</li>
+                 <li>next.js</li>
+                 <li>mongoDB</li>
               </ul>
             </footer>
           </div>
@@ -78,29 +86,37 @@ function Project() {
               </svg>
               <div className="project-links">
                 <a
-                  href="https://github.com/CodeVinayak/Serverless-Voting-Application"
+                  href="https://github.com/ramkrishna415/ApnaVideocall"
                   target="_blank"
                   rel="noreferrer"
                 >
                   <img src={githubIcon} alt="Visit site" />
+                   <a
+                  href="https://apnavideocallfrontend-7ht9.onrender.com/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <img src={externalLink} alt="Visit site" />
+                </a>
                 </a>
               </div>
             </header>
             <div className="body">
-              <h3>Serverless Voting Application for Programming Languages</h3>
+              <h3>ApnaVideoCall</h3>
               <p>
-                Developed a serverless voting app using React, AWS Lambda, API
-                Gateway, and DynamoDB, enabling users to view programming
-                languages, cast votes, and access details through an interactive
-                UI, leveraging serverless architecture for scalability and
-                cost-efficiency.
+               Developed a real-time video calling web 
+               application using the MERN stack, WebRTC, and Socket.io, 
+               enabling users to initiate and join video calls seamlessly
+                through an interactive interface, leveraging peer-to-peer
+                communication for low latency and high-quality streaming.
               </p>
             </div>
             <footer>
               <ul className="tech-list">
-                <li>AWS Lambda</li>
-                <li>API Gateway</li>
-                <li>DynamoDB</li>
+                
+                <li>React.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
               </ul>
             </footer>
           </div>
@@ -125,14 +141,14 @@ function Project() {
               </svg>
               <div className="project-links">
                 <a
-                  href="https://github.com/CodeVinayak/AI-Chatbot-Assistant"
+                  href="https://github.com/ramkrishna415/shop_mart"
                   target="_blank"
                   rel="noreferrer"
                 >
                   <img src={githubIcon} alt="Visit site" />
                 </a>
                 <a
-                  href="https://ai-chatbot-t8fn.onrender.com"
+                  href="https://shop-mart-8o6y.vercel.app/"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -141,19 +157,23 @@ function Project() {
               </div>
             </header>
             <div className="body">
-              <h3>GeniusBot: AI-Powered Assistance with PDF Insight</h3>
+              <h3>Shop_Mart</h3>
               <p>
-                Developed an interactive chatbot application using Streamlit,
-                OpenAI's GPT-3.5-turbo language model, and PyPDF2 for PDF text
-                extraction, enabling users to ask context-based questions on
-                uploaded PDFs and general queries.
+               Developed an e-commerce web application
+                Shop_Mart using the MERN stack, enabling
+                 users to browse products, add items to the cart, 
+                 and place orders through a responsive and user-friendly
+                  interface, leveraging MongoDB for data management 
+               and Express.js for secure backend operations.
               </p>
+                
             </div>
             <footer>
               <ul className="tech-list">
-                <li>Streamlit</li>
-                <li>PyPDF2</li>
-                <li>LangChain</li>
+                <li>React.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
               </ul>
             </footer>
           </div>
@@ -178,14 +198,14 @@ function Project() {
               </svg>
               <div className="project-links">
                 <a
-                  href="https://github.com/CodeVinayak/MediBook-Medical-Appointment-Scheduler-with-Health-History"
+                  href="https://github.com/ramkrishna415/demo-project"
                   target="_blank"
                   rel="noreferrer"
                 >
                   <img src={githubIcon} alt="Visit site" />
                 </a>
                 <a
-                  href="https://medibook.vinayaksingh.com"
+                  href="https://demo-project-2-ytsy.onrender.com"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -194,28 +214,27 @@ function Project() {
               </div>
             </header>
             <div className="body">
-              <h3>MediBook: Medical Appointment Scheduler with Health History</h3>
+              <h3>Airbnb clone</h3>
               <p>
-                Developed a secure medical appointment management platform with
-                CRUD functionality, utilizing role-based access control,
-                encryption techniques, and a robust MySQL database with
-                normalized schema design and stored procedures for efficient
-                scheduling, data privacy, and reliable retrieval of patient
-                records.
+                A full-stack web application developed with Node.js
+                 and Express for the backend, MongoDB Atlas for cloud 
+                 database management,
+                 and HTML, CSS, and JavaScript for the frontend
               </p>
             </div>
             <footer>
               <ul className="tech-list">
-                <li>PHP</li>
+              
                 <li>HTML</li>
                 <li>CSS</li>
-                <li>MySQL</li>
+                <li>JavaScript</li>
+                <li>mongoDB</li>
               </ul>
             </footer>
           </div>
         </ScrollAnimation>
 
-        <ScrollAnimation animateIn="flipInX">
+         <ScrollAnimation animateIn="flipInX">
           <div className="project">
             <header>
               <svg
@@ -234,40 +253,43 @@ function Project() {
               </svg>
               <div className="project-links">
                 <a
-                  href="https://github.com/CodeVinayak/Real-Time-Hand-Gesture-Driven-3D-Object-Manipulation"
+                  href="https://github.com/ramkrishna415/ZerodhaClone"
                   target="_blank"
                   rel="noreferrer"
                 >
                   <img src={githubIcon} alt="Visit site" />
                 </a>
-                <a
-                  href="https://youtu.be/NOm-3MynPLE"
+                {/* <a
+                  href=""
                   target="_blank"
                   rel="noreferrer"
                 >
                   <img src={externalLink} alt="Visit site" />
-                </a>
+                </a> */}
               </div>
             </header>
             <div className="body">
-              <h3>Real-Time Hand Gesture-Driven 3D Object Manipulation</h3>
+              <h3>ZerodhaClone</h3>
               <p>
-                Developed a real-time hand gesture recognition system for
-                intuitive 3D object manipulation using OpenCV, MediaPipe, and
-                scikit-learn, achieving 95.2% accuracy in classification.
+               Full-stack stock trading platform inspired by
+                Zerodha, built with the MERN stack. Features,
+                 real-time market data, buy/sell execution, portfolio tracking,
+                  and order history. Responsive design and API integration deliver a smooth,
+                professional trading experience.
               </p>
             </div>
             <footer>
               <ul className="tech-list">
-                <li>OpenCV</li>
-                <li>MediaPipe</li>
-                <li>scikit-learn</li>
+               <li>React.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
               </ul>
             </footer>
           </div>
-        </ScrollAnimation>
+        </ScrollAnimation> 
 
-        <ScrollAnimation animateIn="flipInX">
+        {/* <ScrollAnimation animateIn="flipInX">
           <div className="project">
             <header>
               <svg
@@ -311,7 +333,7 @@ function Project() {
               </ul>
             </footer>
           </div>
-        </ScrollAnimation>
+        </ScrollAnimation> */}
       </div>
     </div>
   );
