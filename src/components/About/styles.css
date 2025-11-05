@@ -109,7 +109,7 @@
     filter: grayscale(0);
   }
 
-   .profile-image {
+   .about-image img {
     width: 80px;
     height: 80px;
     border-radius: 50%;
