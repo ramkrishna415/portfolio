@@ -29,8 +29,8 @@ export function About() {
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInLeft" delay={0.3 * 1000}>
           <p>
-            I also work with CMS platforms like WordPress and Shopify to streamline content management.
-          </p>
+            As a fresher, I have completed online MERN stack training from AC Institute, gaining practical knowledge in full-stack web development and modern web technologies.
+            </p>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInLeft" delay={400}>
           <div className="education">
