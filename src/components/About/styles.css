@@ -108,14 +108,14 @@
   .about-container .about-image img:hover {
     filter: grayscale(0);
   }
-}
 
-@media (max-width: 480px) {
-  .profile-image img {
-    width: 220px;
-    height: 220px;         
-    object-fit: cover;    
+   .profile-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top center;
     margin: 0 auto;
     display: block;
-  }
+   }
 }
