@@ -36,8 +36,8 @@ export function About() {
           <div className="education">
             <h3>Education:</h3>
             <h4> Bachelor of Technology (B.Tech)</h4>
-            <p>Aditya college of engineering and Technology, Andhra pradesh | July 2022 - Present</p>
-            <p>6.89 CGPA</p>
+            <p>Aditya college of engineering and Technology, Andhra pradesh | July 2022 - May 2026</p>
+            <p>6.96 CGPA</p>
           </div>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInLeft" delay={550}>
