@@ -65,7 +65,7 @@ import React, { useState } from 'react';
 import { BrowserRouter as Router } from 'react-router-dom';
 import { NavHashLink, HashLink } from 'react-router-hash-link';
 import './styles.css';
-import Resume from '../../assets/Ramkrishna Up..pdf';
+import Resume from '../../assets/Ramkrishna (3).pdf';
 
 export function Header() {
   const [isActive, setActive] = useState(false);
